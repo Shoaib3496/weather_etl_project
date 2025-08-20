@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+env/
+venv/
+.venv/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Airflow & runtime artifacts
+logs/
+airflow.log
+*.db
+.env
+
+# Generated ETL outputs
+dags/files/*.json
+dags/files/*.csv
